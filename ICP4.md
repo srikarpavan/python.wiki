@@ -1,6 +1,6 @@
 # Excercise-4
 # Sub:Python and Deep learning
-# ICP4 code:https://github.com/srikarpavan/python/tree/master/ICP4
+# icp4 code:https://github.com/srikarpavan/python/tree/master/ICP4
 # Video Link:https://youtu.be/Id29w1rLad4
 # Name:sesha sai srikar pavan kumar Chongala
 # Student ID:04
